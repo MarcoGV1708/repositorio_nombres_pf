@@ -31,7 +31,15 @@ public class Codigo {
         promedio = total / 3;
 
         System.out.println("\nCliente: " + nombre);
-        System.out.println("Total Compras: S/" + total);
+        
+        //Cambios para github y jenkins
+        System.out.println("\nCOMPRAS:");
+        System.out.println("==================\n");
+        
+        System.out.println("Compra 1: S/" + compra1);
+        System.out.println("Compra 2: S/" + compra2);
+        System.out.println("Compra 3: S/" + compra3);
+        System.out.println("\nTotal Compras: S/" + total);
         System.out.println("Promedio: S/" + promedio);
     }
 }
